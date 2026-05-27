@@ -1,0 +1,38 @@
+.failure-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px 20px;
+  min-height: 60vh;
+}
+
+.failure-image {
+  width: 320px;
+  max-width: 90%;
+  margin-bottom: 24px;
+}
+
+.failure-description {
+  font-size: 20px;
+  font-weight: 500;
+  color: #334155;
+  margin-bottom: 24px;
+}
+
+.retry-button {
+  background-color: #0284c7;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  padding: 10px 24px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.retry-button:hover {
+  background-color: #0369a1;
+}

@@ -1,0 +1,148 @@
+.book-details-route-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: #f8fafc;
+}
+
+.book-details-content-container {
+  flex-grow: 1;
+  max-width: 1000px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 40px 24px;
+}
+
+.book-details-card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.book-details-header {
+  display: flex;
+  gap: 32px;
+  align-items: flex-start;
+}
+
+.book-details-cover-image {
+  width: 180px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 6px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  flex-shrink: 0;
+}
+
+.book-details-text-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.book-details-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 8px;
+  line-height: 1.2;
+}
+
+.book-details-author {
+  font-size: 16px;
+  color: #64748b;
+  margin-bottom: 16px;
+}
+
+.book-details-rating-container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.rating-label {
+  font-size: 14px;
+  color: #475569;
+  font-weight: 500;
+}
+
+.star-icon {
+  color: #f59e0b;
+  font-size: 18px;
+}
+
+.rating-value {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.book-details-status {
+  font-size: 16px;
+  color: #475569;
+}
+
+.status-highlight {
+  font-weight: 600;
+  color: #0284c7;
+}
+
+.divider-line {
+  border: none;
+  border-top: 1px solid #e2e8f0;
+  margin: 12px 0;
+}
+
+.book-description-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.section-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.section-description {
+  font-size: 15px;
+  color: #475569;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .book-details-content-container {
+    padding: 24px 16px;
+  }
+
+  .book-details-card {
+    padding: 24px 16px;
+    gap: 20px;
+  }
+
+  .book-details-header {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .book-details-cover-image {
+    width: 140px;
+    height: 200px;
+  }
+
+  .book-details-title {
+    font-size: 22px;
+  }
+
+  .book-details-rating-container {
+    justify-content: center;
+  }
+}
